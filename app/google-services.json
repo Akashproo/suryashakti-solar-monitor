@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1087877921009",
+    "project_id": "surya-shakti-1dc23",
+    "storage_bucket": "surya-shakti-1dc23.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1087877921009:android:e8fcf1c488f51fc8f91150",
+        "android_client_info": {
+          "package_name": "com.suryasakthi.solar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdjNt_Gs_AxC7z4gvhiKPdfS0ZAjqLwvU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

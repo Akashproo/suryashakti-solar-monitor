@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Surya-Shakti</string>
+    <!-- Replace this with your actual Web Client ID from Firebase Console -> Project Settings -> Google Play services -->
+    <string name="default_web_client_id">1087877921009-mlpek9vr8oqvjsml5r44ssqu239fo910.apps.googleusercontent.com</string>
+</resources>
